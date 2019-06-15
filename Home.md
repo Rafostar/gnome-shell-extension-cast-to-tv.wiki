@@ -1,15 +1,13 @@
-Cast to TV wiki
-
-## Manual
-
+## Cast to TV Manual
 ### Install and config
 * [[Installation]]
+* [[Firewall rules]]
 * [[Configuration]]
 
 ### How to use
 * [[Using with Chromecast]]
 * [[Access integrated web player]]
-* [[Playing content with media player]]
+* [[Playing content with media player app]]
 
 ## Frequently Asked Questions
 

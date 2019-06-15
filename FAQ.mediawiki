@@ -1,0 +1,18 @@
+== Does it require Chromecast? ==
+
+No. You can chose "Web browser | Media player" in extension settings and play your content on other devices using either HTML5 capable web browser or media player app that supports http links as media sources. More details are on the [https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/wiki wiki].
+
+== Do I need to pair Chromecast with my PC? ==
+No. We are scanning local network for Chromecast devices. As long as both devices are on the same network they should find each other.
+
+== I installed dependencies and enabled extension, but it does not work. What is wrong? ==
+After selecting file, check if <b>node server</b> and <b>server monitor</b> are running.
+
+<code>pgrep -a gjs\|node | grep cast-to-tv</code>
+
+If it is not, then something is wrong with dependencies. Make sure you installed all of them, and paths to <b>ffmpeg</b> and <b>ffprobe</b> are correctly set in settings.
+
+If server is running, but Chromecast does not receive any content, try accessing media (using web player or media player app) on the same PC where extension is installed. If it works correctly, try accessing media from other computer or smartphone. If you can not, that means your <b>firewall</b> is blocking you. Change [https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/wiki/Firewall-rules firewall settings].
+
+== Why there is no auto transcoding? ==
+This extension is aimed to be universal. It allows to send files to different devices using various methods. Each receiver (Chromecast, web browser or media player) support different video and audio formats. Even on various Chromecast models support differs. That is why it is up to user to be aware of what formats his receiver supports.
