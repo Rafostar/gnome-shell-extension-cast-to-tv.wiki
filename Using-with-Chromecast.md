@@ -2,10 +2,14 @@
 To play files on your Chromecast. Do as follows:
 1. Make sure you selected `Chromecast` as your receiver type in extension settings.
 2. Select your video, audio or picture file (videos can be optionally transcoded - tick box on bottom left).
-3. After you make your selection, file will be automatically casted to the first Chromecast device on your local network.
+3. After you make your selection, file will be automatically casted to the Chromecast selected in [extension settings](https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/wiki/Configuration#chromecast-options).
+
+If video does not play:
+* Make sure the content audio is stereo (audio transcoding is not implemented yet)
+* Check your [firewall settings](https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/wiki/Firewall-rules).
 
 ### Subtitles support
-Since v6 both external and merged subtitles (inside video container) are supported. Use "Add Subtitles" button during video selection to select external subtitles file. Subtitles inside video container will be automatically detected and send to Chromecast. When you tick "Transcode Video" during video selection, subtitles will be burned into video instead.
+Since v6 both external and merged subtitles (inside video container) are supported. Use `Add Subtitles` button during video selection to select external subtitles file. Subtitles inside video container will be automatically detected and send to Chromecast. When you tick `Transcode Video` during video selection, subtitles will be burned into video instead.
 
 Subtitles that use custom fonts (like fansubs) can be played, but require transcoding.
 
@@ -17,4 +21,4 @@ If your video does not play, tick "Transcode Video" option during the file selec
 ### Remote overview
 [[/images/Remote-Chromecast.png|Cast to TV Remote]]
 
-The remote allows you to control playback directly from Gnome shell. The remote button appears only after connection with Chromecast has been established. Options related to the remote (like position and seek time) can be [configured](https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/wiki/Configuration).
+The remote allows you to control playback directly from Gnome Shell. The remote widget appears only after connection with Chromecast has been established. Options related to the remote (like position and seek time) can be [configured](https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/wiki/Configuration).
