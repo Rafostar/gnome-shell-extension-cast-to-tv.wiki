@@ -8,6 +8,8 @@ Requirements and information about how to install dependencies is in [readme](ht
 **Or download latest stable release directly from GitHub [releases page](https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/releases).<br>
 Extract and install it by running `make install` in terminal.**
 
+When installing with `make` you need have `gettext` package for compiling translations.
+
 Installation from latest source code (unstable):
 ```
 cd /tmp
