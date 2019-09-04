@@ -1,4 +1,11 @@
-Additional firewall rules required for proper connection.<br>Only needed when default firewall config is aggressive (on **default** firewall settings at least **Ubuntu and Fedora **do not** need this**). 
+Additional firewall rules required for proper connection.<br>Only needed when default firewall config is aggressive (on **default** firewall settings at least **Ubuntu and Fedora **do not** need this**).
+
+Allow multicast:
+```
+iptables -A INPUT   -m pkttype --pkt-type multicast -j ACCEPT
+iptables -A FORWARD -m pkttype --pkt-type multicast -j ACCEPT
+iptables -A OUTPUT  -m pkttype --pkt-type multicast -j ACCEPT
+```
 
 Chromecast devices network scanning:
 ```
