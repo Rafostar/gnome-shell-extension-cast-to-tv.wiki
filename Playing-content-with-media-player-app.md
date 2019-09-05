@@ -3,6 +3,9 @@ If you do not have Chromecast, the content can be played using external media pl
 
 The main idea is that you have a PC with media files and another HTPC connected to TV (but it can also be a laptop or smartphone). Then you can select video on your main computer and play it on the other device (without connecting any additional cables) and the main PC will handle optional video conversion, so the other one can play it smoothly.
 
+## Playercast app
+For easy streaming to other Linux running device, check out [Playercast](https://rafostar.github.io/playercast). It turns media player into Chromecast-like receiver for playing cast files and allows controlling playback over local network from GNOME Shell remote widget.
+
 ## Where to get the stream
 Direct link to selected content is: **http://server_ip:port/cast**
 
