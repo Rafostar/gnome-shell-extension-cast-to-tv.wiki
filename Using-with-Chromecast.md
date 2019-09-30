@@ -22,3 +22,5 @@ If your video does not play, tick "Transcode Video" option during the file selec
 [[/images/Remote-Chromecast.png|Cast to TV Remote]]
 
 The remote allows you to control playback directly from Gnome Shell. The remote widget appears only after connection with Chromecast has been established. Options related to the remote (like position and seek time) can be [configured](https://github.com/Rafostar/gnome-shell-extension-cast-to-tv/wiki/Configuration).
+
+Playlist items order can be changed via "Drag and Drop". Drop item anywhere outside the playlist to remove it from queue.
