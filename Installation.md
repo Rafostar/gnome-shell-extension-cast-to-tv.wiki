@@ -16,16 +16,7 @@ cd /tmp
 git clone https://github.com/Rafostar/gnome-shell-extension-cast-to-tv.git
 cd gnome-shell-extension-cast-to-tv
 make install
-cd ~/.local/share/gnome-shell/extensions/cast-to-tv@rafostar.github.com
-npm install
 ```
----
-On some linux distros `node` executable might end up installed as `nodejs` (we do not want that).<br>
-You can verify it by running:
-```
-node --version
-```
-Node version 8+ is recommended. If you do not get the output but `nodejs --version` works, the easiest way to solve this is to create a symlink:
-```
-sudo ln -s `which nodejs` /usr/bin/node
-```
+After installing restart GNOME Shell and enable newly installed extension using Gnome tweak tool.
+
+Remember to install the required npm modules using the extension preferences (settings).
