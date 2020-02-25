@@ -13,6 +13,7 @@
 * [[Info]]
 * [[Post new selection]]
 * [[Add files to playlist]]
+* [[Remote control]]
 
 ## Frequently Asked Questions
 
