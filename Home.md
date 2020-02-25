@@ -9,6 +9,10 @@
 * [[Access integrated web player]]
 * [[Playing content with media player app]]
 
+### Web API
+* [[Info]]
+* [[Post new selection]]
+
 ## Frequently Asked Questions
 
 Any questions left after reading above manual pages?
