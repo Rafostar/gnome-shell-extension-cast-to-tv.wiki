@@ -12,6 +12,7 @@
 ### Web API
 * [[Info]]
 * [[Post new selection]]
+* [[Add files to playlist]]
 
 ## Frequently Asked Questions
 
