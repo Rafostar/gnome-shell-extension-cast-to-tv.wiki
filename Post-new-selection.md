@@ -1,3 +1,7 @@
+It is possible to use HTTP post request to send new file selection to the built-in API server.
+
+The data should be send to `http://ip:port/api/playback-data` and have JSON format as shown in example below. Remember that when selecting new file, its **filepath must also be included in playlist** (does not have to be in first position through):
+
 ```javascript
 const http = require('http');
 
@@ -17,7 +21,7 @@ const postData = {
 const options = {
   host: '127.0.0.1',
   port: 4000,
-  path: '/temp/playback-data',
+  path: '/api/playback-data',
   method: 'POST',
   headers: {
     'Content-Type': 'application/json'
