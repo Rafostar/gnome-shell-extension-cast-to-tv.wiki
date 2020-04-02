@@ -1,3 +1,5 @@
+You can add files to playlist at any time during streaming. Remember that they have to be of the same media type as set during sending selection. Otherwise extension will not know how to handle them correctly.
+
 ```javascript
 const http = require('http');
 
@@ -9,7 +11,7 @@ const postData = [
 const options = {
   host: '127.0.0.1',
   port: 4000,
-  path: '/temp/playlist?append=true',
+  path: '/api/playlist?append=true',
   method: 'POST',
   headers: {
     'Content-Type': 'application/json'
