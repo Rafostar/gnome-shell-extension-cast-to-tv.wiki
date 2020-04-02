@@ -10,14 +10,24 @@ Extract and install it by running `make install` in terminal.**
 
 When installing with `make` you need have `gettext` package for compiling translations.
 
-Installation from latest source code (unstable):
+### Installation from latest source code (unstable)
+
+1. Clone the repo
 ```
 cd /tmp
 git clone https://github.com/Rafostar/gnome-shell-extension-cast-to-tv.git
 cd gnome-shell-extension-cast-to-tv
+```
+2. Master branch code works on 3.34+. If you are on GNOME Shell 3.26-3.32, switch branch to the one named `pre-3.36`. Otherwise skip to next step.
+```
+git checkout pre-3.36
+```
+3. Install
+```
 make install
 ```
-After installing restart GNOME Shell and enable the extension using Gnome tweak tool.
+
+After installing restart GNOME Shell and enable the extension using GNOME Tweak tool.
 
 Remember to install the required npm modules using the extension preferences (settings).
 
