@@ -35,4 +35,5 @@ Remember to install the required npm modules using the extension preferences (se
 The extension requires both `node` and `npm` to be installed in order to work. If you have them and still see this message when opening the extension preferences, then it is probably caused by a non-standard install path that makes them undetectable. This happens for example when node was installed with `nvm`. It can be solved by creating symbolic links to these apps.
 ```
 sudo ln -s /custom/path/to/npm /usr/bin/npm
+sudo ln -s /custom/path/to/node /usr/bin/node
 ```
